@@ -308,8 +308,8 @@ if st.button("Predict Insurance Cost", type="primary", use_container_width=True)
 
 st.markdown("""
 <div class="footer-box">
-    <div class="footer-name">Developed by Ir. Dr. Marni Azira Markom</div>
-    Faculty of Intelligent Computing, Universiti Malaysia Perlis (UniMAP)<br>
+    <div class="footer-name">Developed by Ts. Dr. Amir Nazren Abdul Rahim</div>
+    Faculty of Electronic Engineering & Technology, Universiti Malaysia Perlis (UniMAP)<br>
     AI Regression Workshop 2026
 </div>
 """, unsafe_allow_html=True)
